@@ -22,20 +22,25 @@
     "name": "RLPS Utils",
 
     // Describe what your mod does in more detail here. Also include optional instructions here. You can specify a new line by typing \n.
-    "description": "Very simple patches to the game",
+    "description": "Small quality-of-life patches for RLPS, including the original console VIP and DEV emblems. Existing server colors are preserved.",
 
     // Write your name here. If there are multiple authors then separate them by a comma. For example: "User1, User2"
-    "author": "kikMine",
+    "author": "kikMine, Kaan",
 
     // Optionally include a link to a website for the mod, such as a GitHub repo, a GameBanana page or forum thread.
     "website": "https://rlps.moonwar.eu",
 
     // The current version. It must be in the format of "Major.Minor.Revision" where each value is a number. This is used for update checks,
     // so make sure to update this whenever you update the mod!
-    "version": "1.0.0",
+    "version": "1.1.0",
 
     // Optionally keep a changelog here for the different versions of your mod. The versions are in descending order, so start with the latest.
     "changelog": [
+        {
+            "version": "1.1.0",
+            "date": "2026-12-14",
+            "description": "Restore console VIP and DEV emblems, layouts and name formatting (Kaan; inspired by 2sneaky)."
+        },
         {
             "version": "1.0.0",
             "date": "2026-11-26",
