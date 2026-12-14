@@ -30,6 +30,4 @@ only changes local presentation; it does not change server-assigned roles,
 player identity, scores or networking.
 
 The changes target the tested Ubisoft Connect executable. Other executable
-revisions, including Steam, have not been verified. See the
-[technical notes and patch verification](tools/console-emblems/README.md)
-for implementation details, exact byte patches and Switch evidence.
+revisions, including Steam, have not been verified.
